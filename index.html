@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home Furniture Decor</title>
+<meta name="description" content="Custom sofas, solid beds and TV stands — crafted in Ngara, finished to order. Home Furniture Decor, Ngara, Desai Road, Nairobi.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;background:#f7ead9;color:#332015}
+a{text-decoration:none;color:inherit}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:26px 56px}
+.logo{font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:900;letter-spacing:-.5px}
+.logo span{color:#b3541e;font-size:36px}
+.links a{margin:0 18px;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;opacity:.75}
+.nav-cta,.wa-btn{display:inline-flex;align-items:center;gap:8px;background:#332015;color:#fff;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px}
+.nav-cta{background:#b3541e;color:#fff}
+.wa-btn{background:#1faa55;color:#fff}
+.kicker{font-size:13px;letter-spacing:4px;text-transform:uppercase;color:#b3541e;font-weight:800}
+h1{font-family:Georgia,'Times New Roman',serif;font-size:92px;line-height:.95;letter-spacing:-2px;margin:16px 0 18px}
+.tag{font-size:20px;line-height:1.5;opacity:.85;max-width:520px}
+.city{margin-top:14px;font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.7}
+.cta-row{display:flex;gap:14px;margin-top:26px;align-items:center;flex-wrap:wrap}
+.btn{padding:16px 28px;border-radius:999px;border:2px solid #332015;font-weight:800;font-size:15px}
+.btn.solid{background:#b3541e;border-color:#b3541e;color:#fff}
+.hero{display:flex;flex-direction:column}
+.hero-grid{flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;padding:20px 56px 56px;align-items:center}
+.hero-img{height:640px;border-radius:22px;overflow:hidden;background:#e9c9a1}
+.floatwa{position:fixed;right:28px;bottom:24px;z-index:9;background:#1faa55;color:#fff;padding:14px 22px;border-radius:999px;font-weight:800;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.shop-wrap{padding:24px 56px 48px}
+.collection-kicker{font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#b3541e;font-weight:800}
+h2{font-family:Georgia,'Times New Roman',serif;font-size:56px;letter-spacing:-1.5px;margin:8px 0 4px}
+.sub{opacity:.8;font-size:17px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:18px}
+.feat{border-radius:22px;overflow:hidden;background:#fffaf2;display:flex;flex-direction:column}
+.feat .imgwrap{height:300px}
+.featbody{padding:18px}
+.featbody h3{font-size:21px;line-height:1.3;margin-bottom:8px}
+.featbody p{font-size:14px;line-height:1.5;opacity:.8;margin-bottom:10px}
+.price{font-weight:900;font-size:20px;color:#b3541e;margin-bottom:8px}
+.cardbody a,.featbody a{font-weight:800;color:#b3541e}
+.card{border-radius:22px;overflow:hidden;background:#fffaf2;display:flex;flex-direction:column}
+.card .imgwrap{height:300px}
+.cardbody{padding:16px}
+.cardbody h3{font-size:17px;line-height:1.35;margin-bottom:8px}
+.cardbody p{font-size:13px;line-height:1.45;opacity:.8;margin-bottom:10px}
+.trust{display:flex;gap:14px;margin-top:20px}
+.trust div{flex:1;background:#e9c9a1;border-radius:16px;padding:14px 18px;font-size:14px;font-weight:700;text-align:center}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:28px 56px 36px;border-top:2px solid #e9c9a1;margin-top:8px}
+.footer .flogo{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:900}
+.footer .flogo span{color:#b3541e}
+.footer .ftext{font-size:13px;opacity:.75;line-height:1.6}
+@media (max-width:760px){
+  .nav{padding:18px 20px}
+  .logo{font-size:20px}
+  .links{display:none}
+  .nav-cta{padding:10px 16px;font-size:13px}
+  .hero-grid{grid-template-columns:1fr;gap:18px;padding:6px 20px 24px}
+  h1{font-size:52px;letter-spacing:-1.5px;margin:10px 0}
+  .tag{font-size:16px}
+  .city{font-size:11px;letter-spacing:1.5px}
+  .hero-img{height:300px}
+  .cta-row{display:grid}
+  .btn{text-align:center}
+  .shop-wrap{padding:8px 20px 28px}
+  h2{font-size:36px}
+  .sub{font-size:14px;margin-bottom:14px}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .feat{grid-column:1/3}
+  .feat .imgwrap{height:170px}
+  .featbody{padding:14px}
+  .featbody h3{font-size:17px}
+  .card .imgwrap{height:130px}
+  .cardbody{padding:10px}
+  .cardbody h3{font-size:13px}
+  .cardbody p{font-size:12px}
+  .trust{flex-wrap:wrap}
+  .trust div{flex:1 1 40%;font-size:12px;padding:10px}
+  .footer{padding:20px;display:block;text-align:center}
+  .footer .ftext{margin-top:6px}
+  .floatwa{right:20px;bottom:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="logo">Home Furniture Decor<span>.</span></div>
+  <nav class="links"><a href="#shop">Shop</a><a href="#shop">Collections</a><a href="#shop">About</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="https://wa.link/oxj9ts">WhatsApp</a>
+</header>
+
+<section class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="kicker">NGARA · DESAI ROAD</div>
+      <h1>Home Furniture Decor</h1>
+      <p class="tag">Custom sofas, solid beds and TV stands — crafted in Ngara, finished to order.</p>
+      <div class="city">Ngara, Desai Road, Nairobi — Custom sofas, beds, coffee &amp; TV stands</div>
+      <div class="cta-row">
+        <a class="btn solid" href="#shop">Shop the collection</a>
+        <a class="wa-btn" href="https://wa.link/oxj9ts">Order on WhatsApp · 0759835998</a>
+      </div>
+    </div>
+    <div class="hero-img"><img src="assets/product-05.jpg" alt="Living Room Setup (TV Stand &amp; Coffee Table) — Home Furniture Decor, Ngara Nairobi"></div>
+  </div>
+</section>
+
+<section id="shop" class="shop-wrap">
+  <div class="collection-kicker">The collection · Ngara, Desai Road, Nairobi</div>
+  <h2>Shop bestsellers.</h2>
+  <p class="sub">Custom sofas, beds, coffee &amp; TV stands — made to order in Ngara, delivered across Kenya.</p>
+  <div class="grid">
+    <article class="feat">
+      <div class="imgwrap"><img src="assets/product-05.jpg" alt="Living Room Setup (TV Stand &amp; Coffee Table)"></div>
+      <div class="featbody">
+        <h3>Living Room Setup (TV Stand &amp; Coffee Table)</h3>
+        <p>Matching solid-wood set, made to your wall size. Crafted in Ngara, finished to order.</p>
+        <div class="price">Made to order</div>
+        <a href="https://wa.link/oxj9ts">Order on WhatsApp →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-01.jpg" alt="TV Stand &amp; Coffee Table Set (Wood &amp; White Slats)"></div>
+      <div class="cardbody">
+        <h3>TV Stand &amp; Coffee Table Set (Wood &amp; White Slats)</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-02.jpg" alt="Rattan TV Stand &amp; Fluted Round Coffee Table"></div>
+      <div class="cardbody">
+        <h3>Rattan TV Stand &amp; Fluted Round Coffee Table</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-03.jpg" alt="TV Stand &amp; Fluted Round Coffee Table (Gold Legs)"></div>
+      <div class="cardbody">
+        <h3>TV Stand &amp; Fluted Round Coffee Table (Gold Legs)</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-04.jpg" alt="All-Wood Slatted TV Stand &amp; Tiered Coffee Table"></div>
+      <div class="cardbody">
+        <h3>All-Wood Slatted TV Stand &amp; Tiered Coffee Table</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-06.jpg" alt="Marble &amp; Gold Nesting Coffee Tables"></div>
+      <div class="cardbody">
+        <h3>Marble &amp; Gold Nesting Coffee Tables</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-07.jpg" alt="Dark Wood &amp; Black Metal Nesting Tables"></div>
+      <div class="cardbody">
+        <h3>Dark Wood &amp; Black Metal Nesting Tables</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-08.jpg" alt="Showroom Display (Fluted &amp; Square Coffee Tables)"></div>
+      <div class="cardbody">
+        <h3>Showroom Display (Fluted &amp; Square Coffee Tables)</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-09.jpg" alt="Showroom Display (Black &amp; Wood Fluted Tables)"></div>
+      <div class="cardbody">
+        <h3>Showroom Display (Black &amp; Wood Fluted Tables)</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+    <article class="card">
+      <div class="imgwrap"><img src="assets/product-10.jpg" alt="Showroom Display (White &amp; Black Glass-Top Fluted Tables)"></div>
+      <div class="cardbody">
+        <h3>Showroom Display (White &amp; Black Glass-Top Fluted Tables)</h3>
+        <p>Made to order · Ngara, Nairobi</p>
+        <a href="https://wa.link/oxj9ts">Order this piece →</a>
+      </div>
+    </article>
+  </div>
+  <div class="trust">
+    <div>Delivery across Kenya</div>
+    <div>1-year frame warranty</div>
+    <div>M-Pesa &amp; cash on delivery</div>
+    <div>Free Nairobi delivery this week</div>
+  </div>
+</section>
+
+<footer id="contact" class="footer">
+  <div>
+    <div class="flogo">Home Furniture Decor<span style="color:#b3541e">.</span></div>
+    <div class="ftext">Ngara, Desai Road, Nairobi · Custom sofas, beds, coffee &amp; TV stands<br>WhatsApp <a href="https://wa.link/oxj9ts" style="font-weight:800;color:#b3541e">0759835998</a></div>
+  </div>
+  <a class="nav-cta" href="https://wa.link/oxj9ts">WhatsApp</a>
+</footer>
+
+<a class="floatwa" href="https://wa.link/oxj9ts">WhatsApp us</a>
+</body>
+</html>
